@@ -49,3 +49,6 @@
 {"ts":"2026-12-08T22:19:47.891Z","id":"main-api","ok":false,"status":0,"ms":10000,"note":"2회 연속 실패: The operation was aborted due to timeout"}
 {"ts":"2026-12-08T22:19:47.891Z","id":"ml-api","ok":false,"status":0,"ms":9998,"note":"2회 연속 실패: The operation was aborted due to timeout"}
 {"ts":"2026-12-08T22:19:47.891Z","id":"buildings-pmtiles","ok":false,"status":0,"ms":10001,"note":"2회 연속 실패: The operation was aborted due to timeout"}
+{"ts":"2026-12-09T07:05:52.262Z","id":"main-api","ok":false,"status":0,"ms":10000,"note":"2회 연속 실패: The operation was aborted due to timeout"}
+{"ts":"2026-12-09T07:05:52.262Z","id":"ml-api","ok":false,"status":0,"ms":10001,"note":"2회 연속 실패: The operation was aborted due to timeout"}
+{"ts":"2026-12-09T07:05:52.262Z","id":"buildings-pmtiles","ok":false,"status":0,"ms":10000,"note":"2회 연속 실패: The operation was aborted due to timeout"}
